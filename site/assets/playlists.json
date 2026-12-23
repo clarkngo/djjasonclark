@@ -124,7 +124,8 @@
   "tracks": 50,
   "cover": "assets/covers/dj-jason-clark-signature-set.jpg",
   "group": "Curated",
-  "desc": "The songs I've played most across my recorded sets, 2015–2021, sequenced like a night out."
+  "desc": "The songs I've played most across my recorded sets, 2015–2021, sequenced like a night out.",
+  "spotify": "https://open.spotify.com/playlist/7sf98H5z9Ya1XrvANrzVAb"
  },
  {
   "name": "DJ Jason Clark – Wedding Dance Floor",
@@ -132,7 +133,8 @@
   "tracks": 60,
   "cover": "assets/covers/dj-jason-clark-wedding-dance-floor.jpg",
   "group": "Curated",
-  "desc": "Crowd-pleasers from the weddings I've played: everyone from the flower girl to the grandparents."
+  "desc": "Crowd-pleasers from the weddings I've played: everyone from the flower girl to the grandparents.",
+  "spotify": "https://open.spotify.com/playlist/2lyw26vhzjfUxnv3AcnjDa"
  },
  {
   "name": "DJ Jason Clark – Dinner & Cocktail Hour",
@@ -140,7 +142,8 @@
   "tracks": 40,
   "cover": "assets/covers/dj-jason-clark-dinner-cocktail-hour.jpg",
   "group": "Curated",
-  "desc": "Easy, warm and familiar: background for dinner, drinks and first conversations."
+  "desc": "Easy, warm and familiar: background for dinner, drinks and first conversations.",
+  "spotify": "https://open.spotify.com/playlist/4pE3rWolkvIlAJh305EPDu"
  },
  {
   "name": "DJ Jason Clark – Peak Hour",
@@ -148,7 +151,8 @@
   "tracks": 50,
   "group": "Curated",
   "desc": "Big-room, electro and festival house at 124–132 BPM, for when the night is at full tilt.",
-  "cover": "assets/covers/dj-jason-clark-peak-hour.jpg"
+  "cover": "assets/covers/dj-jason-clark-peak-hour.jpg",
+  "spotify": "https://open.spotify.com/playlist/3GwgHCWd6SNa6pKNUYkF5Z"
  },
  {
   "name": "DJ Jason Clark – Throwback Party",
@@ -156,7 +160,8 @@
   "tracks": 60,
   "cover": "assets/covers/dj-jason-clark-throwback-party.jpg",
   "group": "Curated",
-  "desc": "80s, 90s and 2000s hits that still fill a dance floor."
+  "desc": "80s, 90s and 2000s hits that still fill a dance floor.",
+  "spotify": "https://open.spotify.com/playlist/4VJe25MD1o2BaBD36YBI0u"
  },
  {
   "name": "DJ Jason Clark – Hip Hop & R&B",
@@ -164,7 +169,8 @@
   "tracks": 60,
   "cover": "assets/covers/dj-jason-clark-hip-hop-r-b.jpg",
   "group": "Curated",
-  "desc": "Hip hop and R&B from the 90s to now, the slower, heavier side of my sets."
+  "desc": "Hip hop and R&B from the 90s to now, the slower, heavier side of my sets.",
+  "spotify": "https://open.spotify.com/playlist/0nIjfvDxGjg37pGB0miMGd"
  },
  {
   "name": "DJ Jason Clark – Moombah, Latin & Dancehall",
@@ -172,7 +178,8 @@
   "tracks": 40,
   "cover": "assets/covers/dj-jason-clark-moombah-latin-dancehall.jpg",
   "group": "Curated",
-  "desc": "Moombahton, reggaeton, Latin pop and dancehall: 95–110 BPM with a bounce."
+  "desc": "Moombahton, reggaeton, Latin pop and dancehall: 95–110 BPM with a bounce.",
+  "spotify": "https://open.spotify.com/playlist/3L0cGngTtw1pAytMUje4Hu"
  },
  {
   "name": "DJ Jason Clark – OPM Favorites",
@@ -180,7 +187,8 @@
   "tracks": 40,
   "cover": "assets/covers/dj-jason-clark-opm-favorites.jpg",
   "group": "Curated",
-  "desc": "Original Pilipino Music: the OPM I play for Filipino crowds, from the 80s to now."
+  "desc": "Original Pilipino Music: the OPM I play for Filipino crowds, from the 80s to now.",
+  "spotify": "https://open.spotify.com/playlist/2DoCe14IOwEOx6Y3wKvSCN"
  },
  {
   "name": "DJ Jason Clark – Deep, Disco & Tropical",
@@ -188,21 +196,24 @@
   "tracks": 39,
   "cover": "assets/covers/dj-jason-clark-deep-disco-tropical.jpg",
   "group": "Curated",
-  "desc": "Deep house, nu disco and tropical house: warm-up and sunset energy."
+  "desc": "Deep house, nu disco and tropical house: warm-up and sunset energy.",
+  "spotify": "https://open.spotify.com/playlist/5ORJmrIHCSmbewSE4rXemT"
  },
  {
   "name": "DJ Jason Clark – Electro House",
   "youtube": "https://music.youtube.com/playlist?list=PLRziisI9-VlM",
   "tracks": 205,
   "cover": "assets/covers/electro-house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/4qwxJ0HEOt6nNSxx0pdVBa"
  },
  {
   "name": "DJ Jason Clark – Progressive House",
   "youtube": "https://music.youtube.com/playlist?list=PLbF9zOQ2Bj78",
   "tracks": 189,
   "cover": "assets/covers/progressive-house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/25ErCaD1PqkkhNiRPUOiQ3"
  },
  {
   "name": "DJ Jason Clark – Future House",

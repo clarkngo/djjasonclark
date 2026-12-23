@@ -162,9 +162,9 @@ def search(sp, cache, q):
             if e.http_status != 429:
                 raise
             wait = retry_after(e)
-            if wait is None:
-                wait = 30 * (attempt + 1)
-            if wait > 120:
+            if wait is None or wait > 120:
+                # No Retry-After we can read usually means a long (often ~1 day) block:
+                # stop instead of hammering Spotify with short retries.
                 raise RateLimited(wait)
             print(f"  rate limited, waiting {wait}s", file=sys.stderr)
             time.sleep(wait + 1)
@@ -339,6 +339,9 @@ def main():
         run(sp, cache, groups, args)
     except RateLimited as e:
         save_cache(cache)
+        if e.wait is None:
+            sys.exit("\nSpotify rate limit, and it didn't say for how long (often about a day; "
+                     "the Retry-After it logs above is the real wait). Progress is cached; re-run later.")
         until = time.strftime("%a %H:%M", time.localtime(time.time() + e.wait))
         sys.exit(f"\nSpotify rate limit: it asks us to wait {e.wait // 3600}h {e.wait % 3600 // 60}m "
                  f"(until about {until}). Progress is cached; re-run the same command then "
