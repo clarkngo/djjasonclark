@@ -28,13 +28,6 @@
   "spotify": "https://open.spotify.com/playlist/39uZcadPUi5HhHSosz9knl"
  },
  {
-  "name": "DJ Jason Clark – 10s Latin Pop",
-  "youtube": "https://music.youtube.com/playlist?list=PLaeCN1dwFCrg",
-  "tracks": 4,
-  "cover": "assets/covers/dj-jason-clark-10s-latin-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/3xzL5C7oHmrnxUw5XOLnrs"
- },
- {
   "name": "DJ Jason Clark – 10s Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLaW5fc00bnQE",
   "tracks": 253,
@@ -56,16 +49,9 @@
   "spotify": "https://open.spotify.com/playlist/0PH65OtXdAo3MibiFFwbPL"
  },
  {
-  "name": "DJ Jason Clark – 70s Pop",
-  "youtube": "https://music.youtube.com/playlist?list=PLEhKYoKka0RE",
-  "tracks": 4,
-  "cover": "assets/covers/dj-jason-clark-70s-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/37OGL9NA2Ydzk6Bd7zIlOs"
- },
- {
-  "name": "DJ Jason Clark – 80s Pop",
+  "name": "DJ Jason Clark – 70s & 80s Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLbjExVd6XgTM",
-  "tracks": 32,
+  "tracks": 36,
   "cover": "assets/covers/dj-jason-clark-80s-pop.jpg",
   "spotify": "https://open.spotify.com/playlist/3neQ0KwdJH677MtuEcmSyz"
  },
