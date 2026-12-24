@@ -220,63 +220,72 @@
   "youtube": "https://music.youtube.com/playlist?list=PLPv9qvQgNLHc",
   "tracks": 145,
   "cover": "assets/covers/future-house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/1TY0acIMrXIXt3WMFjCfs1"
  },
  {
   "name": "DJ Jason Clark – Bass House",
   "youtube": "https://music.youtube.com/playlist?list=PLcqMocxJwHpM",
   "tracks": 70,
   "cover": "assets/covers/bass-house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/0bV441GKwV2WxHH1FEPL4D"
  },
  {
   "name": "DJ Jason Clark – House",
   "youtube": "https://music.youtube.com/playlist?list=PLSiXxx3bJn_Q",
   "tracks": 217,
   "cover": "assets/covers/house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/6vdRrbHYlw7lrrCHxIK69t"
  },
  {
   "name": "DJ Jason Clark – Deep House",
   "youtube": "https://music.youtube.com/playlist?list=PLF5SExU2Wb-A",
   "tracks": 136,
   "cover": "assets/covers/deep-house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/6iikBWbH4spWERCtKiaTpX"
  },
  {
   "name": "DJ Jason Clark – Nu Disco",
   "youtube": "https://music.youtube.com/playlist?list=PLdExDkbXOUok",
   "tracks": 75,
   "cover": "assets/covers/nu-disco.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/2Fusq1n2Ou3GFImiKgNQIi"
  },
  {
   "name": "DJ Jason Clark – Tropical House",
   "youtube": "https://music.youtube.com/playlist?list=PLGyR-ZsBJdf4",
   "tracks": 65,
   "cover": "assets/covers/tropical-house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/0UGkCgiCtjgVNYz0qIBAPr"
  },
  {
   "name": "DJ Jason Clark – Tech House",
   "youtube": "https://music.youtube.com/playlist?list=PLeP6d9fILcFU",
   "tracks": 39,
   "cover": "assets/covers/tech-house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/4HMAQESBlQPxFTIfxcKCqn"
  },
  {
   "name": "DJ Jason Clark – Tribal House",
   "youtube": "https://music.youtube.com/playlist?list=PLe0mEvgaNTlU",
   "tracks": 70,
   "cover": "assets/covers/tribal-house.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/3qqlqlw0nzWb75IOrGk4Rt"
  },
  {
   "name": "DJ Jason Clark – Dubstep",
   "youtube": "https://music.youtube.com/playlist?list=PLZ1dX549GhJQ",
   "tracks": 47,
   "cover": "assets/covers/dubstep.jpg",
-  "group": "EDM"
+  "group": "EDM",
+  "spotify": "https://open.spotify.com/playlist/3gE41Lwf0qmN8dHY1g4AaO"
  },
  {
   "name": "DJ Jason Clark – Mainstage: Electro & Progressive",
@@ -284,7 +293,8 @@
   "tracks": 50,
   "cover": "assets/covers/dj-jason-clark-mainstage-electro-progressive.jpg",
   "group": "Curated",
-  "desc": "Electro, big room and progressive house: festival-mainstage anthems at 126–132 BPM."
+  "desc": "Electro, big room and progressive house: festival-mainstage anthems at 126–132 BPM.",
+  "spotify": "https://open.spotify.com/playlist/1rTGocsU58lwX0h3Xv0A6k"
  },
  {
   "name": "DJ Jason Clark – Future & Bass House",
@@ -292,7 +302,8 @@
   "tracks": 49,
   "cover": "assets/covers/dj-jason-clark-future-bass-house.jpg",
   "group": "Curated",
-  "desc": "Future house and bass house: bouncy, wobbly, 124–128 BPM club weapons."
+  "desc": "Future house and bass house: bouncy, wobbly, 124–128 BPM club weapons.",
+  "spotify": "https://open.spotify.com/playlist/4rdrFzGsc2DQZIFc30gYk9"
  },
  {
   "name": "DJ Jason Clark – Warm-Up House",
@@ -300,7 +311,8 @@
   "tracks": 39,
   "cover": "assets/covers/dj-jason-clark-warm-up-house.jpg",
   "group": "Curated",
-  "desc": "House, piano house and deep house at 115–124 BPM: easing a room into the night."
+  "desc": "House, piano house and deep house at 115–124 BPM: easing a room into the night.",
+  "spotify": "https://open.spotify.com/playlist/2Zd3GAcCFHzMjexylMe6du"
  },
  {
   "name": "DJ Jason Clark – Underground: Tech & Tribal",
@@ -308,7 +320,8 @@
   "tracks": 40,
   "cover": "assets/covers/dj-jason-clark-underground-tech-tribal.jpg",
   "group": "Curated",
-  "desc": "Tech house and tribal house: drums, grooves and late-night pressure."
+  "desc": "Tech house and tribal house: drums, grooves and late-night pressure.",
+  "spotify": "https://open.spotify.com/playlist/0LnUruelBmIOBMAliEU35e"
  },
  {
   "name": "DJ Jason Clark – Bass Drop: Dubstep & Future Bass",
@@ -316,6 +329,7 @@
   "tracks": 40,
   "cover": "assets/covers/dj-jason-clark-bass-drop-dubstep-future-bass.jpg",
   "group": "Curated",
-  "desc": "Dubstep, future bass and electronica: half-time drops and big, emotional synths."
+  "desc": "Dubstep, future bass and electronica: half-time drops and big, emotional synths.",
+  "spotify": "https://open.spotify.com/playlist/7uVknibwXc0A809vYGOnz4"
  }
 ]
