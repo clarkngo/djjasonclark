@@ -4,105 +4,120 @@
   "youtube": "https://music.youtube.com/playlist?list=PLMJYJm8q_BP4",
   "tracks": 6,
   "cover": "assets/covers/dj-jason-clark-electropop.jpg",
-  "spotify": "https://open.spotify.com/playlist/5BzT3DaUfPN9P5tNOmKJPQ"
+  "spotify": "https://open.spotify.com/playlist/5BzT3DaUfPN9P5tNOmKJPQ",
+  "desc": "Synth-driven pop at about 120 BPM: Lady Gaga, Kesha, Maroon 5."
  },
  {
   "name": "DJ Jason Clark – Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLTgV_pZ5KwT8",
   "tracks": 125,
   "cover": "assets/covers/dj-jason-clark-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/1ZaquwbpgvLub9rAZDcV5C"
+  "spotify": "https://open.spotify.com/playlist/1ZaquwbpgvLub9rAZDcV5C",
+  "desc": "Current pop for any crowd: Ariana Grande, Pitbull, Selena Gomez and friends."
  },
  {
   "name": "DJ Jason Clark – 00s Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLVn9A9L2gFaU",
   "tracks": 148,
   "cover": "assets/covers/dj-jason-clark-00s-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/3vtzJvHyDkbILXcjhB5yLD"
+  "spotify": "https://open.spotify.com/playlist/3vtzJvHyDkbILXcjhB5yLD",
+  "desc": "2000s pop: Britney, Justin Timberlake, Backstreet Boys, Westlife and Blue."
  },
  {
   "name": "DJ Jason Clark – 10s Dance Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLA5Qc1IJAaM4",
   "tracks": 81,
   "cover": "assets/covers/dj-jason-clark-10s-dance-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/39uZcadPUi5HhHSosz9knl"
+  "spotify": "https://open.spotify.com/playlist/39uZcadPUi5HhHSosz9knl",
+  "desc": "2010s pop with a dance beat, 115–124 BPM: Kygo, Galantis, Cheat Codes, R3HAB."
  },
  {
   "name": "DJ Jason Clark – 10s Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLaW5fc00bnQE",
   "tracks": 253,
   "cover": "assets/covers/dj-jason-clark-10s-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/2doXfCV6Jyt8DdtFvrURVR"
+  "spotify": "https://open.spotify.com/playlist/2doXfCV6Jyt8DdtFvrURVR",
+  "desc": "The big 2010s pop songs: Taylor Swift, Katy Perry, Maroon 5, Camila Cabello."
  },
  {
   "name": "DJ Jason Clark – 20s Dance Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLLAinXBarStA",
   "tracks": 35,
   "cover": "assets/covers/dj-jason-clark-20s-dance-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/1X5qiYiZoMiwf3XE8S7ApI"
+  "spotify": "https://open.spotify.com/playlist/1X5qiYiZoMiwf3XE8S7ApI",
+  "desc": "2020s dance pop around 122 BPM: Diplo, Cheat Codes, Showtek."
  },
  {
   "name": "DJ Jason Clark – 20s Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLUwlUYqSAiqQ",
   "tracks": 82,
   "cover": "assets/covers/dj-jason-clark-20s-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/0PH65OtXdAo3MibiFFwbPL"
+  "spotify": "https://open.spotify.com/playlist/0PH65OtXdAo3MibiFFwbPL",
+  "desc": "2020s pop: Taylor Swift, Justin Bieber, Doja Cat, The Weeknd."
  },
  {
   "name": "DJ Jason Clark – 70s & 80s Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLbjExVd6XgTM",
   "tracks": 36,
   "cover": "assets/covers/dj-jason-clark-80s-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/3neQ0KwdJH677MtuEcmSyz"
+  "spotify": "https://open.spotify.com/playlist/3neQ0KwdJH677MtuEcmSyz",
+  "desc": "70s and 80s classics: Michael Jackson, Madonna, Wham!, Rick Astley."
  },
  {
   "name": "DJ Jason Clark – 90s Pop",
   "youtube": "https://music.youtube.com/playlist?list=PLDJHoCwTbVkI",
   "tracks": 108,
   "cover": "assets/covers/dj-jason-clark-90s-pop.jpg",
-  "spotify": "https://open.spotify.com/playlist/5d0cFj9HAOiEn0cmgkhpLg"
+  "spotify": "https://open.spotify.com/playlist/5d0cFj9HAOiEn0cmgkhpLg",
+  "desc": "90s pop: Backstreet Boys, The Corrs, Westlife, Lighthouse Family."
  },
  {
   "name": "Level 1 EDM",
   "youtube": "https://music.youtube.com/playlist?list=PLfsF6M8E0rC4",
   "tracks": 174,
   "cover": "assets/covers/level-1-edm.jpg",
-  "spotify": "https://open.spotify.com/playlist/4QezWiCcBnwoZYzNSH780N"
+  "spotify": "https://open.spotify.com/playlist/4QezWiCcBnwoZYzNSH780N",
+  "desc": "Lowest-energy EDM crate, 120–125 BPM: deep and melodic house to start a night."
  },
  {
   "name": "Level 2 EDM",
   "youtube": "https://music.youtube.com/playlist?list=PLNVIi0L3953c",
   "tracks": 153,
   "cover": "assets/covers/level-2-edm.jpg",
-  "spotify": "https://open.spotify.com/playlist/19hILuPpnAxWpBg17GjlqL"
+  "spotify": "https://open.spotify.com/playlist/19hILuPpnAxWpBg17GjlqL",
+  "desc": "Building up, 120–128 BPM: The Chainsmokers, Galantis, Major Lazer, Zedd."
  },
  {
   "name": "Level 3 EDM",
   "youtube": "https://music.youtube.com/playlist?list=PLIgXpk6SfqQA",
   "tracks": 159,
   "cover": "assets/covers/level-3-edm.jpg",
-  "spotify": "https://open.spotify.com/playlist/6gzVbr1E4BovILQQ2Erg4t"
+  "spotify": "https://open.spotify.com/playlist/6gzVbr1E4BovILQQ2Erg4t",
+  "desc": "Peak-time EDM at 128 BPM: Calvin Harris, Zedd, 3LAU."
  },
  {
   "name": "Level 4 EDM",
   "youtube": "https://music.youtube.com/playlist?list=PLW2Xq-iG6lq0",
   "tracks": 205,
   "cover": "assets/covers/level-4-edm.jpg",
-  "spotify": "https://open.spotify.com/playlist/3x826KzKPtZ4UuC6ugBTol"
+  "spotify": "https://open.spotify.com/playlist/3x826KzKPtZ4UuC6ugBTol",
+  "desc": "Highest-energy crate at 128 BPM: big-room and progressive, Armin van Buuren, Dyro, Tritonal."
  },
  {
   "name": "Japanese EDM",
   "youtube": "https://music.youtube.com/playlist?list=PLNstu1A9di3w",
   "tracks": 17,
   "cover": "assets/covers/japanese-edm.jpg",
-  "spotify": "https://open.spotify.com/playlist/4BAcRDWGq4FwHCCvHFpBoB"
+  "spotify": "https://open.spotify.com/playlist/4BAcRDWGq4FwHCCvHFpBoB",
+  "desc": "J-core and Japanese EDM at about 128 BPM: Camellia, IOSYS, Alstroemeria Records."
  },
  {
   "name": "Halloween EDM",
   "youtube": "https://music.youtube.com/playlist?list=PLZpCHS2tn1Pw",
   "tracks": 13,
   "cover": "assets/covers/halloween-edm.jpg",
-  "spotify": "https://open.spotify.com/playlist/1SM9qSp8u5d8fC2q9MjMLa"
+  "spotify": "https://open.spotify.com/playlist/1SM9qSp8u5d8fC2q9MjMLa",
+  "desc": "Spooky-season party songs and remixes: Danny Elfman, Eminem, Fall Out Boy."
  },
  {
   "name": "DJ Jason Clark – Signature Set",
@@ -191,7 +206,8 @@
   "tracks": 205,
   "cover": "assets/covers/electro-house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/4qwxJ0HEOt6nNSxx0pdVBa"
+  "spotify": "https://open.spotify.com/playlist/4qwxJ0HEOt6nNSxx0pdVBa",
+  "desc": "Electro house at 126–128 BPM: Calvin Harris, Tiësto, Afrojack, Hardwell."
  },
  {
   "name": "DJ Jason Clark – Progressive House",
@@ -199,7 +215,8 @@
   "tracks": 189,
   "cover": "assets/covers/progressive-house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/25ErCaD1PqkkhNiRPUOiQ3"
+  "spotify": "https://open.spotify.com/playlist/25ErCaD1PqkkhNiRPUOiQ3",
+  "desc": "Progressive house at 125–128 BPM: Martin Garrix, Tiësto, Zedd."
  },
  {
   "name": "DJ Jason Clark – Future House",
@@ -207,7 +224,8 @@
   "tracks": 145,
   "cover": "assets/covers/future-house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/1TY0acIMrXIXt3WMFjCfs1"
+  "spotify": "https://open.spotify.com/playlist/1TY0acIMrXIXt3WMFjCfs1",
+  "desc": "Future house at 122–128 BPM: The Chainsmokers, David Guetta, Martin Garrix."
  },
  {
   "name": "DJ Jason Clark – Bass House",
@@ -215,7 +233,8 @@
   "tracks": 70,
   "cover": "assets/covers/bass-house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/0bV441GKwV2WxHH1FEPL4D"
+  "spotify": "https://open.spotify.com/playlist/0bV441GKwV2WxHH1FEPL4D",
+  "desc": "Bass house at 125–128 BPM: Jauz, JOYRYDE, Tchami."
  },
  {
   "name": "DJ Jason Clark – House",
@@ -223,7 +242,8 @@
   "tracks": 217,
   "cover": "assets/covers/house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/6vdRrbHYlw7lrrCHxIK69t"
+  "spotify": "https://open.spotify.com/playlist/6vdRrbHYlw7lrrCHxIK69t",
+  "desc": "House music at 120–128 BPM: Calvin Harris, Oliver Heldens, Martin Solveig."
  },
  {
   "name": "DJ Jason Clark – Deep House",
@@ -231,7 +251,8 @@
   "tracks": 136,
   "cover": "assets/covers/deep-house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/6iikBWbH4spWERCtKiaTpX"
+  "spotify": "https://open.spotify.com/playlist/6iikBWbH4spWERCtKiaTpX",
+  "desc": "Deep house at 120–125 BPM: Gorgon City, Duke Dumont, Kygo."
  },
  {
   "name": "DJ Jason Clark – Nu Disco",
@@ -239,7 +260,8 @@
   "tracks": 75,
   "cover": "assets/covers/nu-disco.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/2Fusq1n2Ou3GFImiKgNQIi"
+  "spotify": "https://open.spotify.com/playlist/2Fusq1n2Ou3GFImiKgNQIi",
+  "desc": "Nu disco at 116–123 BPM: Purple Disco Machine, Nora En Pure, Croatia Squad."
  },
  {
   "name": "DJ Jason Clark – Tropical House",
@@ -247,7 +269,8 @@
   "tracks": 65,
   "cover": "assets/covers/tropical-house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/0UGkCgiCtjgVNYz0qIBAPr"
+  "spotify": "https://open.spotify.com/playlist/0UGkCgiCtjgVNYz0qIBAPr",
+  "desc": "Tropical house, mostly 100–122 BPM: Kygo, Sam Feldt, Robin Schulz."
  },
  {
   "name": "DJ Jason Clark – Tech House",
@@ -255,7 +278,8 @@
   "tracks": 39,
   "cover": "assets/covers/tech-house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/4HMAQESBlQPxFTIfxcKCqn"
+  "spotify": "https://open.spotify.com/playlist/4HMAQESBlQPxFTIfxcKCqn",
+  "desc": "Tech house at 123–126 BPM: Anna, Matt Sassari, Digitalism."
  },
  {
   "name": "DJ Jason Clark – Tribal House",
@@ -263,7 +287,8 @@
   "tracks": 70,
   "cover": "assets/covers/tribal-house.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/3qqlqlw0nzWb75IOrGk4Rt"
+  "spotify": "https://open.spotify.com/playlist/3qqlqlw0nzWb75IOrGk4Rt",
+  "desc": "Tribal house at 123–127 BPM: drums and percussion for late nights."
  },
  {
   "name": "DJ Jason Clark – Dubstep",
@@ -271,7 +296,8 @@
   "tracks": 47,
   "cover": "assets/covers/dubstep.jpg",
   "group": "EDM",
-  "spotify": "https://open.spotify.com/playlist/3gE41Lwf0qmN8dHY1g4AaO"
+  "spotify": "https://open.spotify.com/playlist/3gE41Lwf0qmN8dHY1g4AaO",
+  "desc": "Dubstep and half-time drops: Slushii, DJ Snake, Zedd."
  },
  {
   "name": "DJ Jason Clark – Mainstage: Electro & Progressive",
